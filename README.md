@@ -1,91 +1,170 @@
 # 🤖 DTS AI Assistant
-
-An AI-powered Retrieval-Augmented Generation (RAG) system that allows users to chat with their personal documents (PDF, DOCX) using natural language.
-
----
-
-## 🚀 Features
-
-- Semantic search using embeddings
-- Vector database retrieval (ChromaDB)
-- GPT-based contextual answering
-- Automatic document summarization
-- Smart document tagging
-- Voice input & output
-- Chat export (TXT / Markdown)
-- Retrieval evaluation metrics (Precision@K, Hit Rate)
-- Unit tests with pytest
+An enterprise-grade **Retrieval-Augmented Generation (RAG)** application that enables users to interact with personal documents such as **PDF** and **DOCX** files through natural language conversations.  
+The system combines semantic search, vector databases, and Large Language Models (LLMs) to deliver accurate, context-aware, and grounded responses.
 
 ---
 
-## 🧠 Architecture
+## 🚀 Key Features
+- 📄 Upload and chat with personal documents (PDF, DOCX)
+- 🔍 Semantic search powered by embeddings
+- 🧠 Context-aware answers using GPT models
+- 🗂️ Vector storage and retrieval with ChromaDB
+- 📝 Automatic document summarization
+- 🏷️ Intelligent document tagging
+- 🎤 Voice input support
+- 🔊 Text-to-speech output
+- 📤 Export chat history (TXT / Markdown)
+- 📊 Retrieval evaluation metrics
+- ✅ Unit testing with pytest
+- ⚡ Clean and responsive UI
+---
+## 🧠 System Architecture
 
-1. Document Loading
-2. Text Chunking with Overlap
-3. Embedding Generation
-4. Vector Storage (ChromaDB)
-5. Top-K Semantic Retrieval
-6. LLM Context Injection
-7. Grounded Answer Generation
+```text
+User Uploads Document
+        ↓
+Document Parsing
+        ↓
+Text Chunking + Overlap
+        ↓
+Embedding Generation
+        ↓
+Vector Storage (ChromaDB)
+        ↓
+Top-K Semantic Retrieval
+        ↓
+LLM Context Injection
+        ↓
+Grounded Answer Generation
+```
 
+## 🛠️ Tech Stack
+| Category | Technologies |
+|---------|--------------|
+| Language | Python |
+| Frontend | Streamlit |
+| AI Models | OpenAI GPT |
+| Embeddings | text-embedding-3-small |
+| Vector DB | ChromaDB |
+| PDF Parsing | PyPDF2 |
+| DOCX Parsing | python-docx |
+| Testing | pytest |
 ---
 
-## 🛠 Tech Stack
-
-- Python
-- Streamlit
-- OpenAI API
-- ChromaDB
-- PyPDF2
-- python-docx
-- pytest
-
----
-
-## 📊 Evaluation
-
-- Precision@K
-- Hit Rate
-- Retrieval performance tracking
-
----
-
-## ⚡ Installation
-
+## 📂 Project Structure
 ```bash
-git clone <repo-url>
+personal-doc-chat-assistant/
+│── app.py
+│── run.py
+│── requirements.txt
+│── .env
+│── README.md
+│
+├── data/
+│   └── vectorstore/
+│
+├── docs/
+│   └── sample_files/
+│
+├── tests/
+│   └── test_app.py
+```
+## ⚙️ Installation & Setup
+### 1️⃣ Clone Repository
+```bash
+git clone https://github.com/your-username/personal-doc-chat-assistant.git
 cd personal-doc-chat-assistant
+```
+
+### 2️⃣ Create Virtual Environment
+```bash
+python -m venv venv
+```
+
+### 3️⃣ Activate Environment
+**Windows**
+```bash
+venv\Scripts\activate
+```
+
+**Mac/Linux**
+```bash
+source venv/bin/activate
+```
+
+### 4️⃣ Install Dependencies
+```bash
 pip install -r requirements.txt
 ```
 
----
-
-## 👥 Team
-
-1. Venkateshkumar M - AI/ML Engineer
-2. Parthiban - AI/ML Fullstack Developer
-3. Tamilharsan - DevOps Engineer
-
----
-
-## 🧪 Chatbot troubleshooting
-
-1. Create `.env` in project root:
+## 🔑 Environment Variables
+Create a `.env` file in the project root:
 
 ```ini
-OPENAI_API_KEY=sk-...
+OPENAI_API_KEY=your_api_key_here
 OPENAI_MODEL=gpt-4o-mini
 EMBEDDING_MODEL=text-embedding-3-small
 ```
 
-2. Ingest documents and run server:
-
+## ▶️ Run Application
 ```bash
 python run.py
 ```
 
-3. Open browser at `http://localhost:5000` and ask a question.
+Open your browser:
+```bash
+http://localhost:5000
+---
 
-4. If the UI shows no response, inspect your terminal for errors (missing key or `No documents are currently indexed`).
+## 💬 Example Use Cases
+- Ask questions from contracts, resumes, notes, reports
+- Summarize long PDF documents instantly
+- Search specific information from multiple files
+- Build personal knowledge assistant
+- Research document intelligence system
+---
 
-5. To reset embeddings, delete `data/vectorstore/*` and rerun `python run.py`.  
+## 📊 Evaluation Metrics
+The retrieval pipeline supports quality measurement using:
+- Precision@K
+- Hit Rate
+- Retrieval Accuracy Tracking
+- Search Performance Analysis
+---
+
+## 🧪 Testing
+Run unit tests:
+```bash
+pytest
+```
+
+## 🛠️ Troubleshooting
+### No Response in UI
+Check terminal logs for:
+- Missing API Key
+- Model errors
+- No indexed documents
+
+### Reset Vector Database
+```bash
+delete data/vectorstore/*
+python run.py
+```
+
+### Re-index Documents
+Upload files again and restart application.
+---
+
+## 📌 Future Improvements
+
+- Multi-user authentication
+- Cloud deployment
+- OCR for scanned PDFs
+- Multi-language support
+- Advanced analytics dashboard
+- Citation-based answers
+---
+
+## 👨‍💻 Author
+**Venkatesh**  
+AI / ML Engineer
