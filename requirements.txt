@@ -1,0 +1,12 @@
+streamlit
+openai
+chromadb
+python-dotenv
+PyPDF2
+python-docx
+pytest
+SpeechRecognition
+pyttsx3
+pyaudio
+flask
+flask-cors

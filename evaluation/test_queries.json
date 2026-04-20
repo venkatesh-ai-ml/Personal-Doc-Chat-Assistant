@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What were the main points from the marketing meeting?",
+    "expected_sources": ["marketing_meeting.docx"]
+  },
+  {
+    "question": "What does the research paper say about climate change?",
+    "expected_sources": ["climate_research.pdf"]
+  },
+  {
+    "question": "Show me the recipe that uses honey and cinnamon.",
+    "expected_sources": ["recipes.docx"]
+  }
+]

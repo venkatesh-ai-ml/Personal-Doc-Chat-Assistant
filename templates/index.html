@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc Assistant | Premium AI Chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="glass-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo">📂</div>
+                <h1>DTS AI</h1>
+            </div>
+            <nav>
+                <button class="nav-item active">💬 Chat</button>
+                <button class="nav-item">📚 Knowledge Base</button>
+                <button class="nav-item">⚙️ Settings</button>
+            </nav>
+            <div class="user-profile">
+                <div class="avatar">👤</div>
+                <div class="user-info">
+                    <p class="user-name">Guest User</p>
+                    <p class="user-status">Online</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h2>DTS Assistant</h2>
+                    <p></p>
+                </div>
+                <div class="header-actions">
+                    <button id="clear-chat" title="Clear Conversation">🗑️</button>
+                </div>
+            </header>
+
+            <div id="chat-messages" class="messages-container">
+                <div class="message assistant">
+                    <div class="bubble">
+                        Hello! I'm your Personal Document Assistant. Ask me anything about your uploaded documents.
+                    </div>
+                </div>
+            </div>
+
+            <footer class="chat-footer">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+                    <button id="send-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
